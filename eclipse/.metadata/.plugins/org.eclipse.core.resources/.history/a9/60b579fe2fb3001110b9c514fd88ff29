@@ -1,0 +1,18 @@
+package app;
+
+import java.util.Map;
+import java.util.TreeMap;
+
+public class StudentDemo {
+
+	public static void main(String[] args) {
+		Map<Integer,Double> map = new TreeMap<>();
+		
+	    map.put(1,90.);
+	    map.put(2,90.);
+	    map.put(32,90.);
+	    map.put(45,90.);
+	    map.put(153,90.);
+	}
+
+}

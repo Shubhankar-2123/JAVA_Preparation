@@ -1,0 +1,17 @@
+package app;
+
+import java.util.Arrays;
+
+
+
+public class ArraysDemo {
+
+	public static void main(String[] args) {
+		Integer [] arr = {23,4,5,6343,573,43,7,5};
+		
+//		Arrays arr1 = new Arrays();
+		
+		System.out.println(Arrays.toString(arr));
+	}
+
+}

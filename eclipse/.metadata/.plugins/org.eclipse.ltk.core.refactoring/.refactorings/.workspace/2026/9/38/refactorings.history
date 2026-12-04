@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;EvenOddStreamAPI&apos; to &apos;StreamAPI&apos;&#x0D;&#x0A;- Original element: &apos;EvenOddStreamAPI&apos;&#x0D;&#x0A;- Renamed element: &apos;EvenOddStreamAPI&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;EvenOddStreamAPI&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=EvenOddStreamAPI" name="StreamAPI" references="true" stamp="1789816435335" version="1.0"/>
+</session>

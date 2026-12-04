@@ -1,0 +1,23 @@
+package apps;
+
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileReader;
+
+public class EmpDemo {
+
+	public static void main(String[] args) throws Exception {
+		
+		BufferedReader br = new BufferedReader(new FileReader("empcsvdata.txt"));
+		String line ;
+		while((line = br.readLine()) != null) {
+			Emp e = new Emp(br.readLine());
+
+		}
+		
+		
+		
+	
+	}
+
+}

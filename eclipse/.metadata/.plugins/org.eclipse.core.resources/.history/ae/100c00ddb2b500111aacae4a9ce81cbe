@@ -1,0 +1,11 @@
+package utility;
+
+public class CopyContent implements Runnable {
+
+	@Override
+	public void run() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

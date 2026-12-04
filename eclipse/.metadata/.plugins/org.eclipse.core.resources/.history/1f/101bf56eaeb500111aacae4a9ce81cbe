@@ -1,0 +1,34 @@
+package utility;
+
+public class CountDown implements Runnable {
+	Thread t;
+	int num;
+	
+	
+	
+	public CountDown() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+
+
+
+	public CountDown( int num) {
+		this.t = new Thread(this);
+		this.num = num;
+	}
+	
+	public Thread getT() {
+		return t;
+	}
+
+
+
+	public void run() {
+		while(num > 0) {
+			System.out.println(" thread prints : "+num);
+			num--;
+		}
+	}
+
+}

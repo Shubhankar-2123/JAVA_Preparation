@@ -1,0 +1,31 @@
+package app;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+import java.util.Set;
+
+
+public class MapDemo {
+
+	public static void main(String[] args) {
+		Map<Integer,String> map = new HashMap<>();
+		
+		map.put(1, "tom");
+		map.put(2, "rom");
+		map.put(3, "yom");
+		map.put(4, "som");
+		map.put(1, "kom");
+		map.put(1, "mom");
+		
+		System.out.println(map);
+		
+		
+		Set <Entry<Integer,String>> set = map.entrySet();
+		
+		for(Entry<Integer,String> e : set) {
+			System.out.println(e);
+		}
+	}
+
+}

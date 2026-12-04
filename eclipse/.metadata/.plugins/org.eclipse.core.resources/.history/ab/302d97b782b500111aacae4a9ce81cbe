@@ -1,0 +1,21 @@
+package app;
+
+public class MyThreaDemo {
+
+	public static void main(String[] args) {
+		MyThreadExtends my = new MyThreadExtends();
+		Thread t = new Thread(my);
+		
+		t.start();
+		for(int i = 0 ;i < 5 ; i ++) {
+			System.out.println("Mian :"+i);
+			try {
+				Thread.sleep(500);
+			} catch (InterruptedException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		}
+	}
+
+}

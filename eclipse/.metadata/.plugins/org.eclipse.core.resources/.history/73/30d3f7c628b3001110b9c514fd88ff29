@@ -1,0 +1,17 @@
+package app;
+
+import java.util.Map;
+
+public class Occurence {
+
+	public static void main(String[] args) {
+		
+		String str = "coccacola";
+		
+	}
+	public static void occurence(String str) {
+		Map<Character,String> map = new HashMap<>();
+		
+	}
+
+}

@@ -1,0 +1,25 @@
+package apps;
+
+public class Emp {
+	private int id;
+	private String name,city,dept;
+	private float salary;
+	public Emp() {
+	}
+	public Emp(int id, String name, String city, String dept, float salary) {
+		this.id = id;
+		this.name = name;
+		this.city = city;
+		this.dept = dept;
+		this.salary = salary;
+	}
+	
+	public Emp(String line) {
+		String[] str = line.split(",");
+		this.id = Integer.parseInt(str[0]);
+		this.name = str[1];
+		this.city= str[4];
+		this.dept = str[2];
+		this.salary = Float.parseFloat(str[3]);
+	}
+}

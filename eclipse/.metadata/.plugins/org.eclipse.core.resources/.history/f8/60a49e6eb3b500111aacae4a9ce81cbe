@@ -1,0 +1,19 @@
+package utility;
+
+public class CopyContent implements Runnable {
+
+	String source,destination;
+	
+	
+	public CopyContent(String source, String destination) {
+		this.source = source;
+		this.destination = destination;
+	}
+
+
+	public void run() {
+		
+
+	}
+
+}

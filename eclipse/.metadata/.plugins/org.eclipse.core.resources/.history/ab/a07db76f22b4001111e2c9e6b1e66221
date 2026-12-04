@@ -1,0 +1,9 @@
+package integerSecond;
+
+public class SecondHeighest {
+
+	public static void main(String[] args) {
+		
+	}
+
+}

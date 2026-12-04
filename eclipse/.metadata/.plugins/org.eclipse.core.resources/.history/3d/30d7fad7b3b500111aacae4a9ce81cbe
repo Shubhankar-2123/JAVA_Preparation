@@ -1,0 +1,28 @@
+package utility;
+
+import java.io.BufferedReader;
+import java.io.FileReader;
+
+public class CopyContent implements Runnable {
+
+	String source,destination;
+	
+	
+	public CopyContent(String source, String destination) {
+		this.source = source;
+		this.destination = destination;
+	}
+	
+
+	public void run() {
+		BufferedReader br ;
+		try {
+			br = new BufferedReader(new FileReader(source+".txt"));
+		}catch(Exception e) {
+			e.printStackTrace();
+		}finally {
+			br.close();
+		}
+	}
+
+}

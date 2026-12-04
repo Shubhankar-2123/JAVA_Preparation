@@ -1,0 +1,19 @@
+package app;
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.lang.reflect.Constructor;
+
+public class ReflectionDemo {
+
+	public static void main(String[] args) throws Exception{
+		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		
+		Class cname = Class.forName(br.readLine());
+		
+		Constructor [] con = cname.getConstructors();
+		
+		System.out.println(con);
+	}
+
+}

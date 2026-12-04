@@ -1,0 +1,26 @@
+package apps;
+
+
+
+public class Emp {
+	private int id;
+	private String name,dept;
+	private float salary;
+	private String city;
+	public Emp() {
+	}
+	public Emp(int id, String name, String city, String dept, float salary) {
+		this.id = id;
+		this.name = name;
+		this.city = city;
+		this.dept = dept;
+		this.salary = salary;
+	}
+	@Override
+	public String toString() {
+		return "Emp [id=" + id + ", name=" + name + ", city=" + city + ", dept=" + dept + ", salary=" + salary + "]";
+	}
+	
+
+	
+}

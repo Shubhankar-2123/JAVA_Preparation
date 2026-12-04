@@ -1,0 +1,14 @@
+package apps;
+
+import utility.CountDown;
+
+public class CountDemo {
+
+	public static void main(String[] args) {
+		
+		CountDown j1 = new CountDown("First",200);
+		CountDown j2 = new CountDown("Second",200);
+		CountDown j3 = new CountDown("Third",200);
+	}
+
+}

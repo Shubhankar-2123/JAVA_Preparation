@@ -1,0 +1,17 @@
+package app;
+
+public class MyThreadLambdaPrimeDemo {
+
+	public static void main(String[] args) {
+		Thread t = new Thread(()->{
+			for(int i = 1 ;i <= 100/i ; i ++) {
+				
+					System.out.println("SubClass :"+i);
+//					Thread.sleep(500);
+				
+			}
+		}); 
+		t.start();
+	}
+
+}

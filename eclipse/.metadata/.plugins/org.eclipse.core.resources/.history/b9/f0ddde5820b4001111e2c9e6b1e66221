@@ -1,0 +1,17 @@
+package stringStart;
+
+import java.util.List;
+import java.util.stream.Stream;
+
+public class StartWith {
+
+	public static void main(String[] args) {
+		Stream<String> str = List.of("Askfg","mom", "Ayufv","Aiygf","sjurhg","A"
+		System.out.println(
+				str.filter(s-> Character.toString(s.charAt(0))=="A")
+				.count()
+				);
+	
+	}
+
+}

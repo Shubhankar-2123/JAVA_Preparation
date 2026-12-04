@@ -1,0 +1,14 @@
+package apps;
+
+public class DefaultThread {
+
+	public static void main(String[] args) {
+		Thread t = new Thread();
+		System.out.println(Thread.getName());
+		System.out.println(t.getPriority());
+		
+		
+		
+	}
+
+}

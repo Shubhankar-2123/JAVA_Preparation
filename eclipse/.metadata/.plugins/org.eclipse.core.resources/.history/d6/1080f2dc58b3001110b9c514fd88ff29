@@ -1,0 +1,56 @@
+package utility;
+
+public class ArrayOperations {
+
+	public static<T> void PrintArray(T [] arr) {
+		for(T n : arr) {
+			System.out.println(n);
+		}
+	}
+	
+	public static <T>void  searchInArray(T []arr,T key ){
+		boolean flag = false;
+		int i ;
+		for( i = 0; i < arr.length;i++) {
+			if(arr[i].equals(key)) {
+				flag = true;
+				break;
+			}
+			
+		}
+		if(flag) {
+			System.out.println("The "+key+" is present at index "+i);
+		}
+		else {
+			System.out.println(key+" Not Found in an array");
+		}
+	}
+	
+	public static <T extends Comparable<? super T>> void sort(T[] arr) {
+        if (arr == null || arr.length <= 1) {
+            return;
+        }
+
+        int n = arr.length;
+        boolean swapped;
+
+        // Outer loop for number of passes
+        for (int i = 0; i < n - 1; i++) {
+            
+
+            // Inner loop for adjacent comparisons
+            for (int j = 0; j < n - i - 1; j++) {
+                // If arr[j] is greater than arr[j+1], swap them
+                if (arr[j].compareTo(arr[j + 1]) > 0) {
+                    T temp = arr[j];
+                    arr[j] = arr[j + 1];
+                    arr[j + 1] = temp;
+                    
+                }
+            }
+            
+            
+        }
+        System.out.println(arr);
+    }
+}

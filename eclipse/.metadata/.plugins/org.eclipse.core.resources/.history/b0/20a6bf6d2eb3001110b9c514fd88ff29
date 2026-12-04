@@ -1,0 +1,11 @@
+package utility;
+
+public class ArrayOperations {
+
+	public static<T> void PrintArray(T [] arr) {
+		for(T n : arr) {
+			System.out.println(n);
+		}
+	}
+
+}

@@ -1,0 +1,18 @@
+package app;
+
+import utility.ArrayOperations;
+import utility.MyClass;
+
+public class Test {
+
+	public static void main(String[] args) {
+		
+		MyClass<Integer> obj = new MyClass<>(23);
+		
+		System.out.println(obj.getValue());
+		
+		Integer [] arr = {23,53,6,68,87,4};
+		ArrayOperations.PrintArray(arr);
+	}
+
+}

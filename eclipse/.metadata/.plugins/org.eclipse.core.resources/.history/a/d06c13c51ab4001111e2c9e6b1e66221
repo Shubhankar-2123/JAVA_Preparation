@@ -1,0 +1,11 @@
+import java.util.stream.Stream;
+
+ackage apps;
+
+public class EvenOddDemo {
+
+	public static void main(String[] args) {
+		Stream<> st = List.of
+	}
+
+}

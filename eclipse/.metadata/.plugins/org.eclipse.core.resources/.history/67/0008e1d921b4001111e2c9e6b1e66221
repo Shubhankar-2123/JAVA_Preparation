@@ -1,0 +1,14 @@
+package sortList;
+
+import java.util.List;
+import java.util.stream.Stream;
+
+public class SortList {
+
+	public static void main(String[] args) {
+		Stream<Integer> st = List.of(344,56,2,5,123,75).stream();
+		
+		st.sorted((a,b)-> b-a).forEach(System.out::println);
+	}
+
+}
